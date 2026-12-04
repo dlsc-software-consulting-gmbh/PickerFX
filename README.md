@@ -1,3 +1,5 @@
+![PickerFX banner](banner.png)
+
 [![JFXCentral](https://img.shields.io/badge/Find_me_on-JFXCentral-blue?logo=googlechrome&logoColor=white)](https://www.jfx-central.com/libraries/pickerfx)
 
 PickerFX is a lightweight framework for creating picker (touch) controls. Currently the only documentation is the source code itself. 
